@@ -1,0 +1,457 @@
+@font-face {
+    font-family: 'Myriad Pro Regular';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Myriad Pro Regular'), url('../fonts/MYRIADPRO-REGULAR.woff2') format('woff2');
+    }
+
+@font-face {
+    font-family: 'Myriad Pro Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Myriad Pro Bold'), url('../fonts/MYRIADPRO-BOLD.woff') format('woff');
+    }
+
+.main {
+  padding: 20px;
+}
+
+.inner-main {
+  border: 1px solid #c6c6c6;
+  position: relative;
+}
+
+.total {
+  color: #6d9eeb;
+  font-size: 49px !important;
+  margin-top: 24px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.triangle {
+  width: 450px;
+  height: 300px;
+  background-color: red;
+  position: absolute;
+  top: -7px;
+  right: -7px;
+  clip-path: polygon(100% 0%, 0% 0%, 100% 100%);
+}
+
+.desc {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.heading h1{
+  color: white;
+  font-size: 36px;
+  margin-bottom: 0;
+}
+
+.heading p {
+  margin-top: 0;
+  text-align: end;
+  color: white;
+  font-size: 20px;
+}
+
+.banner-section {
+  background: #eeeeee;
+  max-width: 100%;
+  width: 100%;
+  display: flex;
+}
+
+.badge-img{
+  padding: 30px;
+}
+
+.table-section {
+  display: flex;
+  padding: 20px;
+}
+
+.flex1 {
+  max-width: 65%;
+  width: 65%;
+}
+
+.flex2 {
+  max-width: 35%;
+  width: 35%;
+  padding: 20px;
+}
+
+.reward {
+  max-width: 65%;
+  width: 65%;
+  display: flex;
+  align-items: center;
+}
+
+.sec-2{
+  max-width: 35%;
+  width: 35%;  
+  position: relative; 
+  align-self: flex-end;
+}
+
+.flx1, .flx2{
+  border: 1px solid #595959;
+}
+
+.flx1{
+  max-width: 35%;
+  width: 35%;
+  text-align: center;
+  background: #ccc;
+}
+
+.flx1 h1{
+  margin: 10px;
+}
+
+.flx2{
+  max-width: 65%;
+  width: 65%;
+  background: #f3f3f3;
+}
+
+.flx2 p {
+  margin: 5px 20px;
+}
+
+.reward-sec{
+  display: flex;
+  padding: 20px;
+  align-items: center;
+  background: #eeeeee;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #ddd;
+}
+
+td {
+  text-align: center;
+}
+
+thead tr th {
+  background-color: #595959;
+  text-align: center;
+  color: white;
+}
+
+th {
+  text-align: right;
+  padding: 10px;
+  white-space: nowrap;
+}
+
+tr:last-child {
+  background-color: #6d9eeb;
+  color: white;
+}
+
+tr:nth-last-child(2) {
+  background-color: #eeeeee;
+}
+
+tr:nth-last-child(2) td {
+  padding: 15px;
+}
+
+th, td {
+  font-family: 'Myriad Pro Regular';
+}
+
+h1,h2,p {
+  font-family: 'Myriad Pro Regular';
+}
+
+.star {
+  width: 30px;
+}
+
+.weekly-sec {
+  display:flex; 
+  width:100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+                      
+.weekly-sec h1 {
+  font-size:40px; 
+  font-family: 'Myriad Pro Regular'; 
+  margin-bottom: 16px
+}
+
+.inner-sec {
+  display:flex; 
+  align-items:center
+}
+
+.deep-inner {
+  margin-right:10px
+}
+
+.deep-inner h1 {
+  font-size:26px; 
+  margin-bottom:0; 
+  font-family: 'Myriad Pro Regular';
+}
+
+.deep-inner p {
+  font-size:11px; 
+  font-family: 'Myriad Pro Regular';
+  margin-top: 5px;
+}
+
+.total {
+  font-size:40px; 
+  color:#6d9eeb
+}
+
+
+@media (min-width:1080px) and (max-width: 1500px){ 
+.levels {
+  right: 13% !important;
+ }
+}
+
+
+@media (min-width:799px) and (max-width: 1080px){
+.weekly-sec {
+  flex-direction: row !important;
+}
+
+.flx1 h1 {
+  font-size: 30px !important;
+}
+
+.flx2 p {
+  font-size: 20px !important;
+}
+
+.box {
+  width: 60px !important;
+}
+
+.barchart {
+  width: 60px !important;
+}
+
+.line {
+  right: -25px !important;
+}
+
+.levels {
+  right: 34% !important;
+  bottom: 50px !important;
+  }
+}
+
+
+/* Add responsive styles for smaller screens */
+@media (max-width: 1080px) {
+   
+.banner-section {
+  justify-content: center;
+}
+
+.banner-section img{
+  width: 100%;
+  max-width: 100%;
+}
+
+.triangle {
+  width: 100%;
+  height: 110px;
+  clip-path: unset;
+  box-shadow: -7px 7px #aed6f1;
+}
+
+.badge-img {
+  margin-top: 121px;
+}
+
+.table-section {
+  flex-direction: column;
+}
+
+.flex1 {
+  max-width: 100%;
+  width: 100%;
+}
+
+.flex2 {
+  max-width: 100%;
+  width: 100%;
+}
+
+.weekly-sec {
+  flex-direction: column;
+  align-items: start;
+}
+
+.weekly-sec h1 {
+  margin-top: 10px;
+}
+
+.result {
+  font-size: 39px !important;
+}
+
+.pips {
+  font-size: 23px !important;
+}
+
+.total {
+  font-size: 40px !important;
+}
+
+.deep-inner p {
+  font-size: 10px !important;
+}
+
+.inner-sec {
+  display:flex; 
+  align-items:center
+}
+
+.reward-sec {
+  align-items: start;
+  flex-direction: column;
+}
+
+.reward {
+  max-width: 100%;
+  width: 100%;
+  flex-direction: column;
+}
+
+.flx1 {
+  max-width: 100%;
+  width: 100%;
+}
+
+.flx2 {
+  max-width: 100%;
+  width: 100%;
+}
+
+.sec-2 {
+  max-width: 100%;
+  width: 100%;
+  margin-top: 250px;
+}
+
+.barchart {
+  height: 230px !important;
+}
+
+.i1st p , .i1st h2  {
+  font-size: 12px !important;
+}
+
+.flx2 p {
+  font-size: 13px;
+  text-align: center;
+}
+
+}
+
+@media (max-width: 768px) {
+.box {
+  width: 33px !important;
+}
+.barchart {
+  width: 33px !important;
+}
+.levels {
+  right: 13% !important;
+  bottom: 50px !important;
+}
+
+.badge-img {
+  padding: 10px !important;
+}
+
+}
+
+
+@media (max-width: 384px) {
+.flx2 p {
+  font-size: 11px !important;
+ }
+}
+
+.box-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.box {
+  width: 40px;
+  height: 50px;
+  border: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.line {
+  position: absolute;
+  background: #4285f4;
+  width: 110px;
+  height: 5px;
+  top: 40px;
+  right: -34px;
+}
+
+.barchart{
+  width:40px;
+  height:450px;
+  background: linear-gradient(to bottom, #434343, #434343 30%, #b7b7b7 30%, #b7b7b7 80%, #f3f3f3 20%);
+  border:1px solid;
+  display: none;
+}
+
+.barchart.active {
+  display: flex;
+  position: absolute;
+  bottom: 50px;
+  }  
+
+.levels {
+  position: absolute;
+  right: 100px;
+  bottom: 100px;
+}
+
+.i1st h2 {
+  margin-bottom: 0;
+}
+
+.i1st p {
+  margin-top: 0;
+}
